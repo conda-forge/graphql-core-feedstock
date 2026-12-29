@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "3.3.2"
+  version: "3.3.3"
   python_check_max: "3.15"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/g/graphql-core/graphql_core-${{ version }}.tar.gz
-  sha256: 15d6eee7d4364fbc202833bc6bd0d504004d8ae7c0aaf620fa884d8e437622f2
+  sha256: f35094b21e7e905baeaa3be3b510c48d635413588c3a44d73154c66433ec0b8c
 
 build:
   number: 0
